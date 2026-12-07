@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://ramoff.github.io',
+  site: 'https://ramoff.ru',
   integrations: [react()],
   vite: {
     plugins: [tailwindcss()],
