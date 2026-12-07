@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import PortfolioCatalog from '../components/PortfolioCatalog';
+import PlatformsSection from '../components/PlatformsSection.astro';
+import TemplateGuide from '../components/TemplateGuide.astro';
+import ContactSection from '../components/ContactSection.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout>
+  <Header />
+
+  <main id="main-content">
+    <Hero />
+
+    <section
+      id="projects"
+      aria-labelledby="projects-heading"
+      class="border-b border-[#DFE3EA] py-14 md:py-16 lg:py-[96px]"
+    >
+      <div class="portfolio-container">
+        <div class="max-w-[62ch]">
+          <h2 id="projects-heading" class="type-h2 text-[#0E1116]">
+            Проекты и карточки-заготовки
+          </h2>
+          <p class="type-lead mt-4 text-[#4A5262]">
+            Шесть готовых слотов под реальные работы — по два на каждую
+            платформу. Нажмите на любую карточку, чтобы увидеть полную структуру
+            кейса.
+          </p>
+        </div>
+
+        <PortfolioCatalog client:idle />
+      </div>
+    </section>
+
+    <PlatformsSection />
+    <TemplateGuide />
+    <ContactSection />
+  </main>
+
+  <Footer />
+</BaseLayout>

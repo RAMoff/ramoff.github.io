@@ -1,0 +1,45 @@
+---
+import { PROFILE } from '../data/profile';
+
+const footerLinks = [
+  { href: '#projects', label: 'Проекты' },
+  { href: '#platforms', label: 'Платформы' },
+  { href: '#template-guide', label: 'Шаблон' },
+  { href: '#contact', label: 'Контакты' },
+];
+---
+
+<footer class="border-t border-[#DFE3EA] py-9">
+  <div
+    class="portfolio-container flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between"
+  >
+    <!-- Zone 1: Brand & Role -->
+    <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.9375rem]">
+      <a
+        href="#top"
+        class="inline-flex min-h-[44px] items-center font-semibold tracking-[-0.02em] text-[#0E1116] no-underline transition-colors hover:text-[#0052FF]"
+      >
+        {PROFILE.name}
+      </a>
+      <span class="text-[#C3CAD6]" aria-hidden="true">·</span>
+      <span class="text-[#4A5262]">{PROFILE.role}</span>
+    </div>
+
+    <!-- Zone 2: Quick Anchor Links -->
+    <nav aria-label="Навигация в подвале" class="flex flex-wrap items-center gap-x-5 gap-y-2">
+      {footerLinks.map((link) => (
+        <a
+          href={link.href}
+          class="inline-flex min-h-[44px] items-center text-[0.875rem] font-medium text-[#4A5262] no-underline transition-colors hover:text-[#0E1116]"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Zone 3: Copyright -->
+    <p class="text-[0.875rem] text-[#5C6577]">
+      © {PROFILE.copyrightYear} {PROFILE.name} · Собрано на Astro и Tailwind
+    </p>
+  </div>
+</footer>

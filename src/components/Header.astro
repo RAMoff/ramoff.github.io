@@ -1,0 +1,166 @@
+---
+import { PROFILE } from '../data/profile';
+
+const navLinks = [
+  { href: '#projects', label: 'Проекты' },
+  { href: '#platforms', label: 'Платформы' },
+  { href: '#template-guide', label: 'Как заполнять' },
+  { href: '#contact', label: 'Контакты' },
+];
+---
+
+<header
+  class="sticky top-0 z-40 border-b border-[#DFE3EA] bg-[#F5F6F8]/88 backdrop-blur-md"
+>
+  <div class="portfolio-container flex h-[68px] items-center justify-between gap-4">
+    <!-- Brand -->
+    <a
+      href="#top"
+      class="inline-flex min-h-[44px] shrink-0 items-center gap-2.5 text-[#0E1116] no-underline transition-opacity hover:opacity-85"
+      aria-label={`${PROFILE.name} — наверх страницы`}
+    >
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 32 32"
+        fill="none"
+        aria-hidden="true"
+        class="shrink-0"
+      >
+        <rect width="32" height="32" rx="7" fill="#0E1116" />
+        <rect x="7" y="7" width="8" height="8" rx="1.5" fill="#F5F6F8" />
+        <rect x="17" y="7" width="8" height="8" rx="1.5" fill="#0052FF" />
+        <rect x="7" y="17" width="8" height="8" rx="1.5" fill="#F5F6F8" />
+        <rect
+          x="17"
+          y="17"
+          width="8"
+          height="8"
+          rx="1.5"
+          stroke="#F5F6F8"
+          stroke-width="1.75"
+        />
+      </svg>
+      <span class="text-[1.0625rem] font-semibold tracking-[-0.02em]">
+        {PROFILE.name}
+      </span>
+      <span
+        class="hidden border-l border-[#DFE3EA] pl-2.5 text-[0.8125rem] font-normal text-[#5C6577] lg:inline"
+      >
+        {PROFILE.brandSublabel}
+      </span>
+    </a>
+
+    <!-- Desktop / Tablet Navigation -->
+    <nav aria-label="Основная навигация" class="hidden items-center gap-5 md:flex lg:gap-7">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="inline-flex min-h-[44px] items-center text-[0.9375rem] font-medium text-[#4A5262] no-underline transition-colors duration-150 hover:text-[#0E1116]"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Desktop / Tablet CTA -->
+    <div class="hidden shrink-0 items-center md:flex">
+      <a href="#contact" class="btn-primary">
+        Связаться
+      </a>
+    </div>
+
+    <!-- Mobile Menu Trigger (44x44) -->
+    <button
+      type="button"
+      id="mobile-menu-toggle"
+      aria-expanded="false"
+      aria-controls="mobile-menu-panel"
+      aria-label="Открыть меню"
+      class="press-tactile-icon relative inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-[8px] border border-[#DFE3EA] bg-[#FFFFFF] text-[#0E1116] hover:border-[#C3CAD6] hover:bg-[#EBEEF3] md:hidden"
+    >
+      <svg
+        id="mobile-menu-icon-open"
+        width="20"
+        height="20"
+        viewBox="0 0 20 20"
+        fill="none"
+        aria-hidden="true"
+        class="mobile-menu-icon opacity-100 scale-100"
+      >
+        <path
+          d="M3 6.5H17M3 13.5H17"
+          stroke="currentColor"
+          stroke-width="1.75"
+          stroke-linecap="round"
+        />
+      </svg>
+      <svg
+        id="mobile-menu-icon-close"
+        width="20"
+        height="20"
+        viewBox="0 0 20 20"
+        fill="none"
+        aria-hidden="true"
+        class="mobile-menu-icon pointer-events-none absolute opacity-0 scale-90"
+      >
+        <path
+          d="M5 5L15 15M15 5L5 15"
+          stroke="currentColor"
+          stroke-width="1.75"
+          stroke-linecap="round"
+        />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation Panel (GPU transform/opacity overlay, inert & visibility-hidden when closed) -->
+  <div
+    id="mobile-menu-panel"
+    data-open="false"
+    aria-hidden="true"
+    inert
+    class="mobile-menu-panel absolute top-full right-0 left-0 z-30 border-b border-[#C3CAD6] bg-[#FFFFFF] md:hidden"
+  >
+    <nav aria-label="Мобильная навигация" class="portfolio-container py-3 pb-5">
+      <ul class="m-0 list-none divide-y divide-[#DFE3EA] p-0">
+        {navLinks.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              data-mobile-nav-link
+              class="flex min-h-[48px] items-center justify-between text-[1rem] font-medium text-[#0E1116] no-underline transition-colors duration-150 hover:text-[#0052FF] active:text-[#0052FF]"
+            >
+              <span>{link.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div class="pt-4">
+        <a
+          href="#contact"
+          data-mobile-nav-link
+          class="btn-primary min-h-[48px] w-full"
+        >
+          Связаться
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Dismissible Mobile Menu Backdrop Scrim (sibling of sticky header to avoid backdrop-filter containing block) -->
+<div
+  id="mobile-menu-backdrop"
+  data-open="false"
+  aria-hidden="true"
+  inert
+  class="mobile-menu-backdrop fixed inset-x-0 top-[68px] bottom-0 z-20 bg-[#0E1116]/40 backdrop-blur-[2px] md:hidden"
+></div>
+
+<script>
+  import { initHeaderMenu, initPortfolioClient } from '../scripts/portfolio-client';
+
+  initPortfolioClient();
+  initHeaderMenu();
+</script>

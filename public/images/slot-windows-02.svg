@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" fill="none" role="img" aria-label="Превью Windows-программы WIN-02">
+  <defs>
+    <linearGradient id="bg-win2" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECF0F5"/>
+      <stop offset="100%" stop-color="#D7DFE9"/>
+    </linearGradient>
+    <linearGradient id="bezel-alu" x1="112" y1="68" x2="1168" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6DEE9"/>
+      <stop offset="50%" stop-color="#B9C3D3"/>
+      <stop offset="100%" stop-color="#9CA8BC"/>
+    </linearGradient>
+    <filter id="shadow-win2" x="64" y="42" width="1152" height="710" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#0E1116" flood-opacity="0.16"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0E1116" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg-win2)"/>
+  <rect x="0" y="698" width="1280" height="102" fill="#D4DCE7"/>
+  <line x1="0" y1="698" x2="1280" y2="698" stroke="#BCC6D7" stroke-width="1.5"/>
+
+  <!-- Precision Aluminum Workstation Stand -->
+  <rect x="596" y="636" width="88" height="78" fill="#B2BCCB"/>
+  <rect x="492" y="708" width="296" height="14" rx="4" fill="#C4CEDD" stroke="#A6B2C4"/>
+
+  <g filter="url(#shadow-win2)">
+    <!-- Brushed-aluminum outer monitor frame -->
+    <rect x="114" y="66" width="1052" height="588" rx="16" fill="url(#bezel-alu)" stroke="#A3AFC2" stroke-width="1.5"/>
+    <!-- Inner dark glass bezel -->
+    <rect x="128" y="80" width="1024" height="552" rx="8" fill="#151A23"/>
+    <!-- Crisp Light-Grey Native Windows Productivity Workspace -->
+    <rect x="140" y="92" width="1000" height="528" rx="4" fill="#F5F7FA"/>
+
+    <!-- App Ribbon / Titlebar -->
+    <rect x="140" y="92" width="1000" height="44" fill="#FFFFFF"/>
+    <line x1="140" y1="136" x2="1140" y2="136" stroke="#DFE5EE"/>
+    <rect x="162" y="106" width="16" height="16" rx="4" fill="#2B4C7E"/>
+    <rect x="188" y="110" width="126" height="8" rx="3" fill="#0E1116"/>
+    <!-- Search Input in Header -->
+    <rect x="466" y="101" width="320" height="26" rx="6" fill="#F3F5F9" stroke="#D7DFE9"/>
+    <rect x="484" y="111" width="108" height="6" rx="3" fill="#8C97AB"/>
+    <!-- Window Controls -->
+    <line x1="1060" y1="114" x2="1072" y2="114" stroke="#5C6678" stroke-width="1.5"/>
+    <rect x="1088" y="109" width="10" height="10" stroke="#5C6678" stroke-width="1.5"/>
+    <path d="M1114 109L1124 119M1124 109L1114 119" stroke="#5C6678" stroke-width="1.5"/>
+
+    <!-- Left Filter / Database Tree Panel -->
+    <rect x="140" y="136" width="218" height="456" fill="#EEF1F6"/>
+    <line x1="358" y1="136" x2="358" y2="592" stroke="#D9E0EB"/>
+
+    <rect x="158" y="158" width="90" height="7" rx="3" fill="#7D889C"/>
+    <rect x="156" y="178" width="186" height="34" rx="6" fill="#2B4C7E"/>
+    <rect x="172" y="191" width="102" height="8" rx="3" fill="#FFFFFF"/>
+    <rect x="308" y="188" width="22" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.22"/>
+
+    <rect x="172" y="230" width="114" height="8" rx="3" fill="#3B4454"/>
+    <rect x="172" y="264" width="96" height="8" rx="3" fill="#5D677A"/>
+    <rect x="172" y="298" width="122" height="8" rx="3" fill="#5D677A"/>
+    <rect x="172" y="332" width="84" height="8" rx="3" fill="#5D677A"/>
+
+    <line x1="158" y1="366" x2="340" y2="366" stroke="#D9E0EB"/>
+    <rect x="158" y="384" width="76" height="7" rx="3" fill="#7D889C"/>
+    <rect x="158" y="406" width="182" height="62" rx="8" fill="#FFFFFF" stroke="#DCE2EC"/>
+    <rect x="174" y="422" width="86" height="8" rx="3" fill="#0E1116"/>
+    <rect x="174" y="440" width="144" height="8" rx="4" fill="#E8EDF4"/>
+    <rect x="174" y="440" width="104" height="8" rx="4" fill="#2B4C7E"/>
+
+    <!-- Center Tabular Database Workspace -->
+    <!-- Action Toolbar -->
+    <rect x="358" y="136" width="538" height="48" fill="#FFFFFF"/>
+    <line x1="358" y1="184" x2="896" y2="184" stroke="#DFE5EE"/>
+    <rect x="378" y="148" width="98" height="24" rx="5" fill="#2B4C7E"/>
+    <rect x="394" y="157" width="66" height="6" rx="3" fill="#FFFFFF"/>
+    <rect x="488" y="148" width="86" height="24" rx="5" fill="#F2F5F9" stroke="#D6DEE9"/>
+    <rect x="586" y="148" width="86" height="24" rx="5" fill="#F2F5F9" stroke="#D6DEE9"/>
+
+    <!-- Table Container -->
+    <rect x="378" y="204" width="498" height="366" rx="8" fill="#FFFFFF" stroke="#DCE3ED"/>
+    <!-- Table Header -->
+    <rect x="378" y="204" width="498" height="36" rx="8" fill="#F6F8FB"/>
+    <line x1="378" y1="240" x2="876" y2="240" stroke="#E2E8F0"/>
+    <rect x="398" y="218" width="56" height="7" rx="3" fill="#7C879B"/>
+    <rect x="498" y="218" width="94" height="7" rx="3" fill="#7C879B"/>
+    <rect x="668" y="218" width="64" height="7" rx="3" fill="#7C879B"/>
+    <rect x="786" y="218" width="62" height="7" rx="3" fill="#7C879B"/>
+
+    <!-- Selected Row -->
+    <rect x="379" y="241" width="496" height="44" fill="#EBF1F8"/>
+    <rect x="379" y="241" width="4" height="44" fill="#2B4C7E"/>
+    <rect x="398" y="259" width="54" height="8" rx="3" fill="#1E3A63"/>
+    <rect x="498" y="259" width="128" height="8" rx="3" fill="#0E1116"/>
+    <rect x="668" y="255" width="72" height="16" rx="4" fill="#2B4C7E"/>
+    <rect x="786" y="259" width="58" height="8" rx="3" fill="#0E1116"/>
+
+    <!-- Subsequent Clean Rows -->
+    <g stroke="#EDF0F5">
+      <line x1="378" y1="285" x2="876" y2="285"/>
+      <line x1="378" y1="331" x2="876" y2="331"/>
+      <line x1="378" y1="377" x2="876" y2="377"/>
+      <line x1="378" y1="423" x2="876" y2="423"/>
+      <line x1="378" y1="469" x2="876" y2="469"/>
+      <line x1="378" y1="515" x2="876" y2="515"/>
+    </g>
+    <!-- Row cells -->
+    <rect x="398" y="304" width="48" height="8" rx="3" fill="#6F7B91"/>
+    <rect x="498" y="304" width="114" height="8" rx="3" fill="#242B38"/>
+    <rect x="668" y="300" width="64" height="16" rx="4" fill="#E8F6F1"/>
+    <rect x="786" y="304" width="50" height="8" rx="3" fill="#4A5466"/>
+
+    <rect x="398" y="350" width="52" height="8" rx="3" fill="#6F7B91"/>
+    <rect x="498" y="350" width="136" height="8" rx="3" fill="#242B38"/>
+    <rect x="668" y="346" width="64" height="16" rx="4" fill="#EBF1F8"/>
+    <rect x="786" y="350" width="62" height="8" rx="3" fill="#4A5466"/>
+
+    <rect x="398" y="396" width="44" height="8" rx="3" fill="#6F7B91"/>
+    <rect x="498" y="396" width="102" height="8" rx="3" fill="#242B38"/>
+    <rect x="668" y="392" width="64" height="16" rx="4" fill="#E8F6F1"/>
+    <rect x="786" y="396" width="54" height="8" rx="3" fill="#4A5466"/>
+
+    <rect x="398" y="442" width="56" height="8" rx="3" fill="#6F7B91"/>
+    <rect x="498" y="442" width="124" height="8" rx="3" fill="#242B38"/>
+    <rect x="668" y="438" width="64" height="16" rx="4" fill="#ECEFF5"/>
+    <rect x="786" y="442" width="48" height="8" rx="3" fill="#4A5466"/>
+
+    <rect x="398" y="488" width="50" height="8" rx="3" fill="#6F7B91"/>
+    <rect x="498" y="488" width="118" height="8" rx="3" fill="#242B38"/>
+    <rect x="668" y="484" width="64" height="16" rx="4" fill="#EBF1F8"/>
+    <rect x="786" y="488" width="56" height="8" rx="3" fill="#4A5466"/>
+
+    <rect x="398" y="534" width="46" height="8" rx="3" fill="#6F7B91"/>
+    <rect x="498" y="534" width="108" height="8" rx="3" fill="#242B38"/>
+    <rect x="668" y="530" width="64" height="16" rx="4" fill="#E8F6F1"/>
+    <rect x="786" y="534" width="52" height="8" rx="3" fill="#4A5466"/>
+
+    <!-- Right Carbon Inspector Pane -->
+    <rect x="896" y="136" width="244" height="456" fill="#161C26"/>
+    <rect x="918" y="162" width="84" height="18" rx="5" fill="#2B4C7E"/>
+    <rect x="930" y="168" width="60" height="6" rx="3" fill="#FFFFFF"/>
+    <rect x="918" y="196" width="156" height="12" rx="4" fill="#F2F5FA"/>
+    <rect x="918" y="218" width="188" height="7" rx="3" fill="#8491A6"/>
+    <rect x="918" y="234" width="142" height="7" rx="3" fill="#6D7A91"/>
+
+    <line x1="918" y1="264" x2="1118" y2="264" stroke="#283245"/>
+    <rect x="918" y="284" width="200" height="92" rx="8" fill="#1F2735" stroke="#2E394D"/>
+    <rect x="934" y="302" width="76" height="7" rx="3" fill="#8491A6"/>
+    <rect x="934" y="320" width="114" height="16" rx="4" fill="#F2F5FA"/>
+    <rect x="934" y="348" width="166" height="8" rx="4" fill="#2C374C"/>
+    <rect x="934" y="348" width="124" height="8" rx="4" fill="#4D79BA"/>
+
+    <rect x="918" y="396" width="200" height="114" rx="8" fill="#1F2735" stroke="#2E394D"/>
+    <rect x="934" y="416" width="90" height="7" rx="3" fill="#8491A6"/>
+    <rect x="934" y="438" width="152" height="7" rx="3" fill="#C7D1E0"/>
+    <rect x="934" y="458" width="134" height="7" rx="3" fill="#C7D1E0"/>
+    <rect x="934" y="478" width="112" height="7" rx="3" fill="#8491A6"/>
+
+    <rect x="918" y="530" width="200" height="38" rx="7" fill="#2B4C7E"/>
+    <rect x="974" y="546" width="88" height="6" rx="3" fill="#FFFFFF"/>
+
+    <!-- Bottom Status Bar -->
+    <rect x="140" y="592" width="1000" height="28" fill="#E6EBF3"/>
+    <line x1="140" y1="592" x2="1140" y2="592" stroke="#D1D9E6"/>
+    <circle cx="158" cy="606" r="4" fill="#0D7A5F"/>
+    <rect x="170" y="603" width="124" height="6" rx="3" fill="#4A5466"/>
+    <rect x="1038" y="603" width="82" height="6" rx="3" fill="#6F7B91"/>
+  </g>
+</svg>

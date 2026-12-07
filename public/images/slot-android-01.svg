@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" fill="none" role="img" aria-label="Превью Android-приложения AND-01">
+  <defs>
+    <linearGradient id="bg-a1" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDF1F5"/>
+      <stop offset="100%" stop-color="#DCE3EB"/>
+    </linearGradient>
+    <radialGradient id="light-a1" cx="300" cy="100" r="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow-phone" x="220" y="40" width="840" height="740" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#0E1116" flood-opacity="0.18"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0E1116" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg-a1)"/>
+  <rect width="1280" height="800" fill="url(#light-a1)"/>
+
+  <!-- Architectural Stone Plinth -->
+  <rect x="190" y="650" width="900" height="150" fill="#E2E8F0"/>
+  <line x1="190" y1="650" x2="1090" y2="650" stroke="#C9D3E0" stroke-width="1.5"/>
+
+  <g filter="url(#shadow-phone)">
+    <!-- LEFT ANDROID PHONE (Daylight UI) -->
+    <rect x="304" y="76" width="310" height="632" rx="40" fill="#1A202B" stroke="#364052" stroke-width="2"/>
+    <rect x="318" y="90" width="282" height="604" rx="30" fill="#F8FAFC"/>
+    <!-- Punch-hole camera -->
+    <circle cx="459" cy="110" r="5" fill="#1A202B"/>
+
+    <!-- Top status & heading -->
+    <rect x="342" y="138" width="92" height="10" rx="4" fill="#8C97AA"/>
+    <rect x="342" y="158" width="164" height="18" rx="4" fill="#0E1116"/>
+    <circle cx="562" cy="156" r="16" fill="#E8F6F1"/>
+    <circle cx="562" cy="156" r="6" fill="#0D7A5F"/>
+
+    <!-- Geometric Progress Ring Card -->
+    <rect x="342" y="198" width="234" height="148" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="408" cy="272" r="40" stroke="#E6EEF0" stroke-width="10"/>
+    <path d="M408 232 A40 40 0 1 1 373 292" stroke="#0D7A5F" stroke-width="10" stroke-linecap="round"/>
+    <rect x="394" y="266" width="28" height="12" rx="3" fill="#0E1116"/>
+    <rect x="468" y="242" width="82" height="10" rx="3" fill="#0E1116"/>
+    <rect x="468" y="262" width="64" height="7" rx="3" fill="#8C97AA"/>
+    <rect x="468" y="286" width="76" height="22" rx="11" fill="#E8F6F1"/>
+    <rect x="482" y="294" width="48" height="6" rx="3" fill="#0D7A5F"/>
+
+    <!-- Task List Items -->
+    <rect x="342" y="366" width="234" height="68" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="358" y="388" width="24" height="24" rx="7" fill="#0D7A5F"/>
+    <path d="M365 400L369 404L376 396" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="396" y="388" width="118" height="9" rx="3" fill="#0E1116"/>
+    <rect x="396" y="405" width="76" height="6" rx="3" fill="#8C97AA"/>
+
+    <rect x="342" y="446" width="234" height="68" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="358" y="468" width="24" height="24" rx="7" fill="#E8F6F1" stroke="#0D7A5F" stroke-width="1.5"/>
+    <rect x="396" y="468" width="132" height="9" rx="3" fill="#0E1116"/>
+    <rect x="396" y="485" width="92" height="6" rx="3" fill="#8C97AA"/>
+
+    <rect x="342" y="526" width="234" height="68" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="358" y="548" width="24" height="24" rx="7" fill="#EDF1F6"/>
+    <rect x="396" y="548" width="106" height="9" rx="3" fill="#0E1116"/>
+    <rect x="396" y="565" width="84" height="6" rx="3" fill="#8C97AA"/>
+
+    <!-- Bottom Android Nav Bar -->
+    <rect x="342" y="616" width="234" height="52" rx="16" fill="#0E1116"/>
+    <circle cx="386" cy="642" r="7" fill="#0D7A5F"/>
+    <circle cx="435" cy="642" r="5" fill="#637087"/>
+    <circle cx="484" cy="642" r="5" fill="#637087"/>
+    <rect x="526" y="630" width="34" height="24" rx="8" fill="#0D7A5F"/>
+
+    <!-- RIGHT ANDROID PHONE (Dark-Slate UI, slightly offset elevation) -->
+    <rect x="666" y="106" width="310" height="632" rx="40" fill="#181D27" stroke="#364052" stroke-width="2"/>
+    <rect x="680" y="120" width="282" height="604" rx="30" fill="#121721"/>
+    <circle cx="821" cy="140" r="5" fill="#2A3345"/>
+
+    <!-- Top Dark Header -->
+    <rect x="704" y="168" width="80" height="9" rx="3" fill="#76849B"/>
+    <rect x="704" y="186" width="142" height="16" rx="4" fill="#F2F5FA"/>
+    <rect x="880" y="176" width="58" height="24" rx="12" fill="#0D7A5F" fill-opacity="0.26"/>
+    <rect x="894" y="185" width="30" height="6" rx="3" fill="#3CC59D"/>
+
+    <!-- Weekly Activity Matrix -->
+    <rect x="704" y="226" width="234" height="176" rx="18" fill="#1A212E" stroke="#283244"/>
+    <rect x="724" y="246" width="104" height="8" rx="3" fill="#C7D1E0"/>
+    <!-- 7 day bars -->
+    <rect x="724" y="328" width="18" height="52" rx="5" fill="#283347"/>
+    <rect x="754" y="308" width="18" height="72" rx="5" fill="#283347"/>
+    <rect x="784" y="294" width="18" height="86" rx="5" fill="#0D7A5F"/>
+    <rect x="814" y="318" width="18" height="62" rx="5" fill="#283347"/>
+    <rect x="844" y="280" width="18" height="100" rx="5" fill="#0D7A5F"/>
+    <rect x="874" y="298" width="18" height="82" rx="5" fill="#1E9E7B"/>
+    <rect x="904" y="312" width="18" height="68" rx="5" fill="#283347"/>
+
+    <!-- Offline Sync Card -->
+    <rect x="704" y="420" width="234" height="96" rx="16" fill="#1A212E" stroke="#283244"/>
+    <rect x="724" y="442" width="90" height="9" rx="3" fill="#F2F5FA"/>
+    <rect x="724" y="460" width="150" height="6" rx="3" fill="#7D8BA2"/>
+    <rect x="724" y="484" width="194" height="10" rx="5" fill="#252F42"/>
+    <rect x="724" y="484" width="154" height="10" rx="5" fill="#0D7A5F"/>
+
+    <!-- Quick Action Tiles -->
+    <rect x="704" y="534" width="110" height="94" rx="16" fill="#1A212E" stroke="#283244"/>
+    <circle cx="732" cy="564" r="12" fill="#0D7A5F" fill-opacity="0.25"/>
+    <circle cx="732" cy="564" r="5" fill="#3CC59D"/>
+    <rect x="720" y="594" width="66" height="8" rx="3" fill="#E3E8F0"/>
+
+    <rect x="828" y="534" width="110" height="94" rx="16" fill="#0D7A5F"/>
+    <circle cx="856" cy="564" r="12" fill="#FFFFFF" fill-opacity="0.22"/>
+    <rect x="844" y="594" width="68" height="8" rx="3" fill="#FFFFFF"/>
+
+    <!-- Gesture pill -->
+    <rect x="774" y="704" width="94" height="5" rx="2.5" fill="#414D63"/>
+  </g>
+</svg>

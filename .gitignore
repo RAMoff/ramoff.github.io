@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Generated types & Astro cache
+.astro/
+
+# QA & local screenshots
+.qa-screenshots/
+
+# Environment variables
+.env*
+
+# OS & logs
+npm-debug.log*
+.DS_Store
+Thumbs.db

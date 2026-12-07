@@ -1,0 +1,94 @@
+---
+import '../styles/global.css';
+import { PROFILE } from '../data/profile';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = PROFILE.seo.title,
+  description = PROFILE.seo.description,
+} = Astro.props;
+
+const canonicalUrl = Astro.site
+  ? new URL(Astro.url.pathname, Astro.site).toString()
+  : undefined;
+const ogImageUrl = Astro.site
+  ? new URL(PROFILE.seo.ogImage, Astro.site).toString()
+  : PROFILE.seo.ogImage;
+---
+
+<!doctype html>
+<html lang={PROFILE.seo.lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#F5F6F8" />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <meta property="og:title" content={PROFILE.seo.ogTitle} />
+    <meta property="og:description" content={PROFILE.seo.ogDescription} />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={PROFILE.seo.ogTitle} />
+    <meta name="twitter:description" content={PROFILE.seo.ogDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Native Cyrillic Google Fonts: Golos Text + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+    <slot />
+
+    <!-- Global accessible toast notification -->
+    <div
+      id="portfolio-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      class="portfolio-toast pointer-events-none fixed right-4 bottom-4 left-4 z-50 mx-auto flex max-w-sm items-center gap-2.5 rounded-[10px] border border-[#272E3D] bg-[#0E1116] px-4 py-3 text-[0.9375rem] font-medium text-[#F5F6F8] sm:right-6 sm:bottom-6 sm:left-auto sm:mx-0"
+      data-open="false"
+    >
+      <span
+        class="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0D7A5F] text-white"
+        aria-hidden="true"
+      >
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path
+            d="M2.5 6.2L4.9 8.6L9.5 3.6"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </span>
+      <span id="portfolio-toast-text"></span>
+    </div>
+
+    <script>
+      import { initPortfolioClient } from '../scripts/portfolio-client';
+
+      initPortfolioClient();
+    </script>
+  </body>
+</html>

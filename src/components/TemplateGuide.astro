@@ -1,0 +1,175 @@
+---
+const TEMPLATE_SNIPPET = `{
+  id: 'web-01',
+  slotCode: 'WEB-01',
+  platform: 'web',
+  isTemplate: false,
+  title: 'Название вашего проекта',
+  summary: 'Короткое описание сути и результата.',
+  stack: ['Astro', 'TypeScript', 'Tailwind CSS'],
+  image: '/images/my-project.webp',
+  liveUrl: 'https://your-project.example',
+  repoUrl: 'https://github.com/username/repo',
+}`;
+
+const steps = [
+  {
+    num: '01',
+    title: 'Сохраните скриншот',
+    text: 'Положите превью 16:9 или 16:10 в папку public/images/.',
+  },
+  {
+    num: '02',
+    title: 'Заполните слот',
+    text: 'Замените текст, стек и ссылки в файле src/data/projects.ts.',
+  },
+  {
+    num: '03',
+    title: 'Обновите профиль',
+    text: 'Укажите своё имя, почту и ссылки в src/data/profile.ts.',
+  },
+];
+---
+
+<section
+  id="template-guide"
+  aria-labelledby="template-guide-heading"
+  class="bg-[#0E1116] py-14 text-[#F5F6F8] md:py-16 lg:py-[96px]"
+>
+  <div class="portfolio-container">
+    <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:items-center lg:gap-8">
+      <!-- Left 5 Columns: Narrative + 3 Steps -->
+      <div class="min-w-0 lg:col-span-5">
+        <h2 id="template-guide-heading" class="type-h2 text-[#F5F6F8]">
+          Добавление реального проекта занимает две минуты
+        </h2>
+
+        <p class="type-lead mt-4 text-[#C7CEDB]">
+          Сайт построен без тяжёлой админки: все карточки управляются одним
+          типизированным массивом. Чтобы заменить заготовку, достаточно обновить
+          объект и картинку.
+        </p>
+
+        <ol class="mt-8 space-y-4">
+          {steps.map((step) => (
+            <li
+              class="flex items-start gap-4 rounded-[12px] border border-[#272E3D] bg-[#161B24] p-4"
+            >
+              <span class="type-mono-meta mt-0.5 shrink-0 rounded-[6px] border border-[#272E3D] bg-[#0E1116] px-2 py-1 text-[#8FB3FF]">
+                {step.num}
+              </span>
+              <div class="min-w-0">
+                <h3 class="text-[1rem] font-semibold text-[#F5F6F8]">
+                  {step.title}
+                </h3>
+                <p class="mt-1 text-[0.9375rem] leading-[1.5] text-[#C7CEDB]">
+                  {step.text}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      <!-- Right 7 Columns: Hand-Highlighted TypeScript Code Card -->
+      <div class="min-w-0 lg:col-span-7">
+        <div class="overflow-hidden rounded-[12px] border border-[#272E3D] bg-[#161B24]">
+          <!-- Code Card Top Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#272E3D] px-4 py-3 sm:px-5">
+            <div class="flex items-center gap-2.5">
+              <span
+                class="h-2.5 w-2.5 shrink-0 rounded-[3px] bg-[#0052FF]"
+                aria-hidden="true"
+              ></span>
+              <span class="type-mono-meta text-[#F5F6F8]">
+                src/data/projects.ts
+              </span>
+            </div>
+
+            <button
+              type="button"
+              id="copy-template-btn"
+              data-copy-text={TEMPLATE_SNIPPET}
+              class="btn-inverted w-full justify-center sm:w-auto"
+            >
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 15 15"
+                fill="none"
+                aria-hidden="true"
+              >
+                <rect
+                  x="5"
+                  y="5"
+                  width="8"
+                  height="8"
+                  rx="1.5"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                />
+                <path
+                  d="M10 5V3.5C10 2.67157 9.32843 2 8.5 2H3.5C2.67157 2 2 2.67157 2 3.5V8.5C2 9.32843 2.67157 10 3.5 10H5"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                />
+              </svg>
+              <span id="copy-template-label">Скопировать шаблон</span>
+            </button>
+          </div>
+
+          <!-- Syntax-Highlighted Code Block -->
+          <div class="overflow-x-auto p-5 sm:p-6">
+            <pre class="m-0 font-mono text-[0.8125rem] leading-[1.75] text-[#F5F6F8] sm:text-[0.875rem]"><code><span class="text-[#8E98AB]">{'{'}</span>
+  <span class="text-[#93B4FF]">id</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'web-01'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">slotCode</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'WEB-01'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">platform</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'web'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">isTemplate</span><span class="text-[#8E98AB]">:</span> <span class="text-[#F5C587]">false</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">title</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'Название вашего проекта'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">summary</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'Короткое описание сути и результата.'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">stack</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8E98AB]">[</span><span class="text-[#8CE0C5]">'Astro'</span><span class="text-[#8E98AB]">,</span> <span class="text-[#8CE0C5]">'TypeScript'</span><span class="text-[#8E98AB]">,</span> <span class="text-[#8CE0C5]">'Tailwind CSS'</span><span class="text-[#8E98AB]">],</span>
+  <span class="text-[#93B4FF]">image</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'/images/my-project.webp'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">liveUrl</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'https://your-project.example'</span><span class="text-[#8E98AB]">,</span>
+  <span class="text-[#93B4FF]">repoUrl</span><span class="text-[#8E98AB]">:</span> <span class="text-[#8CE0C5]">'https://github.com/username/repo'</span><span class="text-[#8E98AB]">,</span>
+<span class="text-[#8E98AB]">{'}'}</span></code></pre>
+          </div>
+
+          <!-- Compact Metadata Footer Strip -->
+          <div class="border-t border-[#272E3D] bg-[#0E1116]/60 px-5 py-3 font-mono text-[0.8125rem] text-[#8E98AB]">
+            public/images/ · src/data/projects.ts · src/data/profile.ts
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { copyPortfolioText, showPortfolioToast } from '../scripts/portfolio-client';
+
+  const btn = document.getElementById('copy-template-btn');
+  const label = document.getElementById('copy-template-label');
+
+  if (btn && label) {
+    let resetTimer: number | null = null;
+
+    btn.addEventListener('click', async () => {
+      const text = btn.getAttribute('data-copy-text') || '';
+      const copied = await copyPortfolioText(text);
+
+      if (copied) {
+        label.textContent = 'Шаблон скопирован';
+        showPortfolioToast('Шаблон объекта скопирован в буфер');
+
+        if (resetTimer !== null) {
+          window.clearTimeout(resetTimer);
+        }
+
+        resetTimer = window.setTimeout(() => {
+          label.textContent = 'Скопировать шаблон';
+          resetTimer = null;
+        }, 2000);
+      }
+    });
+  }
+</script>
